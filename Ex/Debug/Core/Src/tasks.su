@@ -1,0 +1,10 @@
+tasks.c:17:6:clearAllLed	8	static
+tasks.c:26:6:task1	8	static
+tasks.c:30:6:task2	8	static
+tasks.c:34:6:task3	8	static
+tasks.c:38:6:task4	8	static
+tasks.c:42:6:task5	8	static
+tasks.c:46:6:OneShot	8	static
+tasks.c:50:13:subKeyProcess	8	static
+tasks.c:55:6:getKeyInput	8	static
+tasks.c:74:6:taskBinaryPattern	8	static
